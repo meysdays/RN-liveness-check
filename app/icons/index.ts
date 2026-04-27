@@ -1,0 +1,7 @@
+export {default as VideoIcon} from '../icons/video.svg'
+export {default as FaceIcon} from '../icons/face.svg'
+export {default as DashBoardIcon} from '../icons/dashboard.svg'
+export {default as BudgetIcon} from '../icons/budgets.svg'
+export {default as InsightIcon} from '../icons/insights.svg'
+export {default as SettingIcon} from '../icons/settings.svg'
+export {default as BellIcon} from '../icons/bell.svg'
