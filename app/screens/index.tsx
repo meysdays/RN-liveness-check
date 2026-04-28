@@ -15,7 +15,7 @@ import { router } from "expo-router";
 import { useIsFocused } from "@react-navigation/native";
 
 export default function HomeScreen() {
-  const device = useCameraDevice("back");
+  const device = useCameraDevice("front");
   const { hasPermission, requestPermission } = useCameraPermission();
   const [isCameraActive, setIsCameraActive] = useState(true);
   const isFocused = useIsFocused()
@@ -200,11 +200,11 @@ export default function HomeScreen() {
 
         <View className="flex-1 justify-center items-center">
           {!hasPermission || !device ? (
-            <View className="border-6 border-blue-600 p-24 rounded-full bg-gray-300">
+            <View className="border-8 border-blue-600 p-24 rounded-full bg-gray-300">
               <VideoIcon />
             </View>
           ) : (
-            <View className="w-72 h-72 rounded-full border-[6px] border-blue-600 overflow-hidden bg-blue-50">
+            <View className="w-72 h-72 rounded-full border-8 border-blue-600 overflow-hidden bg-blue-50">
               <Camera
                 style={{ width: "100%", height: "100%" }}
                 device={device}
